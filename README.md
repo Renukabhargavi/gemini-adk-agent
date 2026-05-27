@@ -4,6 +4,23 @@ A production-ready, clean, and containerized AI Agent backend using **FastAPI** 
 
 ---
 
+## 🌐 Live Service & Links
+
+- **Live Deployment**: [https://gemini-adk-agent-607916740576.us-central1.run.app/](https://gemini-adk-agent-607916740576.us-central1.run.app/)
+- **API Docs (Interactive Swagger UI)**: [https://gemini-adk-agent-607916740576.us-central1.run.app/docs](https://gemini-adk-agent-607916740576.us-central1.run.app/docs)
+
+---
+
+## 🛠️ Tech Stack
+
+- **Python** (v3.10+)
+- **FastAPI** (Asynchronous API framework)
+- **Google Gemini** (Gemini 2.5 Flash via Google GenAI SDK)
+- **Docker** (Multi-stage containerization)
+- **Google Cloud Run** (Fully-managed serverless deployment)
+
+---
+
 ## Folder Structure
 
 ```text
@@ -124,7 +141,7 @@ You can query the server locally using `curl`:
 ```bash
 curl -X POST http://localhost:8080/agent \
   -H "Content-Type: application/json" \
-  -d '{"message": "Please summarize what is photosythesis in one sentence."}'
+  -d '{"message": "Please summarize what is photosynthesis in one sentence."}'
 ```
 
 ---
